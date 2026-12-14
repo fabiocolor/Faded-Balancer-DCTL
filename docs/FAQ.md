@@ -158,7 +158,15 @@ There is no universally correct node position for every scan. Verify the channel
 
 **Which Resolve versions are supported?**
 
-Faded Balancer DCTL v1.7.0 targets DaVinci Resolve 19.1 or later. Older versions are not supported because the current DCTL uses newer Transform DCTL UI definitions and tooltips.
+Faded Balancer DCTL v1.7.0 targets DaVinci Resolve Studio 19.1 or later. Older versions are not supported because the current DCTL uses newer Transform DCTL UI definitions and tooltips.
+
+**Does it work in the free version of DaVinci Resolve?**
+
+No. DCTLs only run in DaVinci Resolve Studio. On the free version, use [Faded Balancer Pro](https://github.com/fabiocolor/Faded-Balancer-OFX), the OFX plugin edition. It also runs in Nuke, Natron and other OFX hosts.
+
+**Is the DCTL still developed?**
+
+The DCTL is in maintenance and receives bug fixes. New features go into Faded Balancer Pro. See [Which edition to use](../README.md#which-edition-to-use).
 
 <p align="center">
   <a href="../README.md">Back to Home</a>

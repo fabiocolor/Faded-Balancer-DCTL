@@ -10,6 +10,10 @@
   <img src="https://img.shields.io/badge/license-MIT-green" alt="License">
 </p>
 
+> **Requires DaVinci Resolve Studio.** DCTLs do not run in the free version of DaVinci Resolve.
+> On the free version, use [Faded Balancer Pro](https://github.com/fabiocolor/Faded-Balancer-OFX), the OFX plugin edition.
+> See [Which edition to use](#which-edition-to-use).
+
 <p align="center">
   <a href="https://github.com/fabiocolor/Faded-Balancer-DCTL/releases/latest">
     <img src="https://img.shields.io/badge/Download-Easy%20Installer-red?style=for-the-badge" alt="Download Easy Installer">
@@ -34,6 +38,23 @@
 Faded Balancer is a DaVinci Resolve Transform DCTL for balancing RGB channels in faded film scans. It combines an assisted two-point range correction with direct channel controls, additive and min/max channel mixing, presets, and inspection tools.
 
 It is a grading and restoration-preparation tool, not a content-reconstruction system. It can reposition or expand surviving channel information; it cannot recreate detail that is absent, flat, or already clipped before the DCTL.
+
+---
+
+### Which edition to use
+
+Faded Balancer comes in two editions. The DCTL is in maintenance: it receives bug fixes, and new development happens in Faded Balancer Pro.
+
+| | Faded Balancer DCTL | [Faded Balancer Pro (OFX)](https://github.com/fabiocolor/Faded-Balancer-OFX) |
+| --- | --- | --- |
+| DaVinci Resolve | Studio only | Free and Studio |
+| Other hosts | None | Nuke, Natron, Phoenix, DustBuster+ and other OFX hosts |
+| Balancing | Two-point recovery from operator picks | Auto Balance in optical density, Pick Neutral, shared reel memory |
+| Reference still match and `.cube` export | No | Yes |
+| Manual per-channel grading, mixing and presets | Yes | Kept for older projects, hidden from the 1.9 panel |
+| What gets installed | One plain-text `.dctl` file | A compiled plugin (unsigned installers) |
+
+Use the DCTL with Resolve Studio when a fully manual, inspectable single-file tool is preferred. Use Faded Balancer Pro on the free version of Resolve, in other OFX hosts, or for automatic balancing.
 
 ---
 
@@ -147,7 +168,7 @@ Presets are starting recipes, not automatic restoration. With **Preset Tonal Onl
 
 ### Working Domain and Compatibility
 
-- **Supported Resolve version:** DaVinci Resolve 19.1 or later. This DCTL uses current Transform DCTL UI features and tooltips; older versions are not a supported target.
+- **Supported Resolve version:** DaVinci Resolve Studio 19.1 or later. DCTLs do not run in the free version of Resolve; use [Faded Balancer Pro](https://github.com/fabiocolor/Faded-Balancer-OFX) there. This DCTL uses current Transform DCTL UI features and tooltips; older versions are not a supported target.
 - **No implicit color-space conversion:** The DCTL operates directly on the node-input RGB code values. It does not know whether those values are log, linear, scene-referred, or display-referred.
 - **Best sampling conditions:** Use two genuinely neutral, unclipped areas that belong to the same illumination and material family. Specular highlights, colored shadows, channel clipping, or different illuminants can produce a technically correct but visually wrong endpoint match.
 - **Fade Correction calibration:** Its luma S-curve is designed around a normalized `0..1` working interval. Signed Gamma and most other stages remain numerically defined outside that interval, but their creative response will differ between log and linear encodings.
@@ -187,6 +208,8 @@ These examples show possible manual or preset balances. They are examples, not a
 ---
 
 ### Installation
+
+The DCTL requires DaVinci Resolve Studio. On the free version of Resolve, install [Faded Balancer Pro](https://github.com/fabiocolor/Faded-Balancer-OFX) instead.
 
 1. **Windows:** Use `winget install FabioColor.FadedBalancerDCTL` after `winget show FabioColor.FadedBalancerDCTL` reports 1.7.0; otherwise use the latest-release installer below.
 2. **Installer ZIP fallback:**

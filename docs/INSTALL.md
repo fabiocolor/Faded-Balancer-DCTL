@@ -2,6 +2,8 @@
 
 These instructions apply to Faded Balancer DCTL 1.7.0. Restart DaVinci Resolve after installing, replacing, or removing the DCTL.
 
+The DCTL requires DaVinci Resolve Studio 19.1 or later. DCTLs do not run in the free version of Resolve, so the DCTL will install but not appear or render there. On the free version, use [Faded Balancer Pro](https://github.com/fabiocolor/Faded-Balancer-OFX), the OFX plugin edition.
+
 ## Windows installer
 
 Download either of these assets from the official GitHub release:
