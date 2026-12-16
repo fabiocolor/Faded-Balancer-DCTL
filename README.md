@@ -1,7 +1,7 @@
 # Faded Balancer DCTL
 
 <p align="center">
-  <a href="https://github.com/sponsors/fabiocolor"><img src="https://img.shields.io/badge/Sponsor-❤️-red?style=for-the-badge" alt="Sponsor"></a>
+  <a href="https://ko-fi.com/fabiocolor"><img src="https://img.shields.io/badge/Support-Ko--fi-ff5e5b?style=for-the-badge" alt="Ko-fi"></a>
   <a href="https://paypal.me/fabiocolor"><img src="https://img.shields.io/badge/Donate-PayPal-blue?style=for-the-badge" alt="Donate"></a>
 </p>
 
@@ -232,12 +232,12 @@ See the [installation guide](docs/INSTALL.md).
 
 ---
 
-### Community & Support
+### Support
+
+Faded Balancer DCTL is free and open source. Developing it is not free, though: inference, AI subscriptions and compute all cost money. If it is useful to you, you can support the work on [Ko-fi](https://ko-fi.com/fabiocolor) or [PayPal](https://paypal.me/fabiocolor). Any help is welcome, and thank you.
 
 - **Discussions:** [GitHub Discussions](https://github.com/fabiocolor/Faded-Balancer-DCTL/discussions)
 - **Contact:** [Email](mailto:info@fabiocolor.com), [Instagram](https://www.instagram.com/fabiocolor), [LinkedIn](https://www.linkedin.com/in/fabiobedoya/), or [YouTube](https://www.youtube.com/@fabiocolor)
-
-If you find the tool useful, you can support its continued development through [GitHub Sponsors](https://github.com/sponsors/fabiocolor) or [PayPal](https://paypal.me/fabiocolor).
 
 ---
 
