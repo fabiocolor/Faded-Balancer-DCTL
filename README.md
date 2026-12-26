@@ -232,6 +232,8 @@ See the [installation guide](docs/INSTALL.md).
 
 ---
 
+See all five [free film restoration tools](https://fabiocolor.github.io/experimental-film-restoration-ml/tools/), and which one to use for which problem.
+
 ### Support
 
 Faded Balancer DCTL is free and open source. Developing it is not free, though: inference, AI subscriptions and compute all cost money. If it is useful to you, you can support the work on [Ko-fi](https://ko-fi.com/fabiocolor) or [PayPal](https://paypal.me/fabiocolor). Any help is welcome, and thank you.
